@@ -1,0 +1,38 @@
+# Visual Studio logic and temp files
+.vs/
+*.user
+*.suo
+*.ipch
+*.aps
+*.sdf
+*.opensdf
+*.db
+
+# Build results and output directories
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+Debug/
+Release/
+
+# Compiled binary files
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.sbr
+*.obj
+*.idb
+*.tlog
+*.lastbuildstate
+
+# NuGet Packages
+packages/
+*.nupkg
+
+# Other logs and system files
+*.log
+Thumbs.db
+Desktop.ini
